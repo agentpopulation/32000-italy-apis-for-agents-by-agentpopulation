@@ -1,0 +1,43 @@
+{
+ "repo": "32000-italy-apis-for-agents-by-agentpopulation",
+ "title": "Italy API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 32795,
+ "unique_urls": 32795,
+ "services": 164,
+ "formats": {
+  "xml": 5482,
+  "json": 27131,
+  "geojson": 178,
+  "csv": 4
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 14631,
+  "Government & Open Data": 12607,
+  "Statistics & Economy": 4824,
+  "Environment": 364,
+  "Science": 132,
+  "Hazards": 109,
+  "Transport & Mobility": 84,
+  "Weather & Climate": 36,
+  "Hydrology & Oceans": 8
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `IT` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Italy_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 32795
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
